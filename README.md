@@ -11,7 +11,7 @@
 
 1.Клонируйте репозиторий:
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/slayth3dragon/yandex-disk-api-tests>
 cd yandex-disk-api-tests
 ```
 2.Установите зависимости:
